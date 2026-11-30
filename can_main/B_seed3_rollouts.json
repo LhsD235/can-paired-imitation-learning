@@ -1,0 +1,10 @@
+{
+  "successes": 11,
+  "episodes": 50,
+  "success_rate": 0.22,
+  "evaluation_seconds": 113.82376650000515,
+  "evaluation_seed": 20261201,
+  "max_steps": 400,
+  "condition_label": 0,
+  "representative_state_id": "new_20261201_001"
+}

@@ -1,0 +1,509 @@
+{
+  "dataset_sha256": "5ad06c3591d929eadddc8a7511200a08a58686bfbb22691e966398f0fa005d66",
+  "split_seed": 42,
+  "strategy": "Retain the 10 official validation pairs; sample 10 of the 90 official training pairs.",
+  "train": [
+    {
+      "initial_state_id": "pair_000",
+      "success": "demo_1",
+      "failure": "demo_0"
+    },
+    {
+      "initial_state_id": "pair_001",
+      "success": "demo_11",
+      "failure": "demo_10"
+    },
+    {
+      "initial_state_id": "pair_002",
+      "success": "demo_101",
+      "failure": "demo_100"
+    },
+    {
+      "initial_state_id": "pair_005",
+      "success": "demo_107",
+      "failure": "demo_106"
+    },
+    {
+      "initial_state_id": "pair_006",
+      "success": "demo_109",
+      "failure": "demo_108"
+    },
+    {
+      "initial_state_id": "pair_007",
+      "success": "demo_111",
+      "failure": "demo_110"
+    },
+    {
+      "initial_state_id": "pair_008",
+      "success": "demo_113",
+      "failure": "demo_112"
+    },
+    {
+      "initial_state_id": "pair_009",
+      "success": "demo_115",
+      "failure": "demo_114"
+    },
+    {
+      "initial_state_id": "pair_010",
+      "success": "demo_117",
+      "failure": "demo_116"
+    },
+    {
+      "initial_state_id": "pair_011",
+      "success": "demo_119",
+      "failure": "demo_118"
+    },
+    {
+      "initial_state_id": "pair_012",
+      "success": "demo_13",
+      "failure": "demo_12"
+    },
+    {
+      "initial_state_id": "pair_013",
+      "success": "demo_121",
+      "failure": "demo_120"
+    },
+    {
+      "initial_state_id": "pair_016",
+      "success": "demo_127",
+      "failure": "demo_126"
+    },
+    {
+      "initial_state_id": "pair_017",
+      "success": "demo_129",
+      "failure": "demo_128"
+    },
+    {
+      "initial_state_id": "pair_019",
+      "success": "demo_133",
+      "failure": "demo_132"
+    },
+    {
+      "initial_state_id": "pair_020",
+      "success": "demo_135",
+      "failure": "demo_134"
+    },
+    {
+      "initial_state_id": "pair_021",
+      "success": "demo_137",
+      "failure": "demo_136"
+    },
+    {
+      "initial_state_id": "pair_022",
+      "success": "demo_139",
+      "failure": "demo_138"
+    },
+    {
+      "initial_state_id": "pair_023",
+      "success": "demo_15",
+      "failure": "demo_14"
+    },
+    {
+      "initial_state_id": "pair_024",
+      "success": "demo_141",
+      "failure": "demo_140"
+    },
+    {
+      "initial_state_id": "pair_025",
+      "success": "demo_143",
+      "failure": "demo_142"
+    },
+    {
+      "initial_state_id": "pair_026",
+      "success": "demo_145",
+      "failure": "demo_144"
+    },
+    {
+      "initial_state_id": "pair_027",
+      "success": "demo_147",
+      "failure": "demo_146"
+    },
+    {
+      "initial_state_id": "pair_028",
+      "success": "demo_149",
+      "failure": "demo_148"
+    },
+    {
+      "initial_state_id": "pair_030",
+      "success": "demo_153",
+      "failure": "demo_152"
+    },
+    {
+      "initial_state_id": "pair_031",
+      "success": "demo_155",
+      "failure": "demo_154"
+    },
+    {
+      "initial_state_id": "pair_033",
+      "success": "demo_159",
+      "failure": "demo_158"
+    },
+    {
+      "initial_state_id": "pair_034",
+      "success": "demo_17",
+      "failure": "demo_16"
+    },
+    {
+      "initial_state_id": "pair_035",
+      "success": "demo_161",
+      "failure": "demo_160"
+    },
+    {
+      "initial_state_id": "pair_037",
+      "success": "demo_165",
+      "failure": "demo_164"
+    },
+    {
+      "initial_state_id": "pair_038",
+      "success": "demo_167",
+      "failure": "demo_166"
+    },
+    {
+      "initial_state_id": "pair_039",
+      "success": "demo_169",
+      "failure": "demo_168"
+    },
+    {
+      "initial_state_id": "pair_040",
+      "success": "demo_171",
+      "failure": "demo_170"
+    },
+    {
+      "initial_state_id": "pair_041",
+      "success": "demo_173",
+      "failure": "demo_172"
+    },
+    {
+      "initial_state_id": "pair_042",
+      "success": "demo_175",
+      "failure": "demo_174"
+    },
+    {
+      "initial_state_id": "pair_043",
+      "success": "demo_177",
+      "failure": "demo_176"
+    },
+    {
+      "initial_state_id": "pair_044",
+      "success": "demo_179",
+      "failure": "demo_178"
+    },
+    {
+      "initial_state_id": "pair_045",
+      "success": "demo_19",
+      "failure": "demo_18"
+    },
+    {
+      "initial_state_id": "pair_046",
+      "success": "demo_181",
+      "failure": "demo_180"
+    },
+    {
+      "initial_state_id": "pair_047",
+      "success": "demo_183",
+      "failure": "demo_182"
+    },
+    {
+      "initial_state_id": "pair_048",
+      "success": "demo_185",
+      "failure": "demo_184"
+    },
+    {
+      "initial_state_id": "pair_049",
+      "success": "demo_187",
+      "failure": "demo_186"
+    },
+    {
+      "initial_state_id": "pair_051",
+      "success": "demo_191",
+      "failure": "demo_190"
+    },
+    {
+      "initial_state_id": "pair_052",
+      "success": "demo_193",
+      "failure": "demo_192"
+    },
+    {
+      "initial_state_id": "pair_053",
+      "success": "demo_195",
+      "failure": "demo_194"
+    },
+    {
+      "initial_state_id": "pair_054",
+      "success": "demo_197",
+      "failure": "demo_196"
+    },
+    {
+      "initial_state_id": "pair_055",
+      "success": "demo_199",
+      "failure": "demo_198"
+    },
+    {
+      "initial_state_id": "pair_056",
+      "success": "demo_3",
+      "failure": "demo_2"
+    },
+    {
+      "initial_state_id": "pair_057",
+      "success": "demo_21",
+      "failure": "demo_20"
+    },
+    {
+      "initial_state_id": "pair_058",
+      "success": "demo_23",
+      "failure": "demo_22"
+    },
+    {
+      "initial_state_id": "pair_059",
+      "success": "demo_25",
+      "failure": "demo_24"
+    },
+    {
+      "initial_state_id": "pair_060",
+      "success": "demo_27",
+      "failure": "demo_26"
+    },
+    {
+      "initial_state_id": "pair_062",
+      "success": "demo_31",
+      "failure": "demo_30"
+    },
+    {
+      "initial_state_id": "pair_063",
+      "success": "demo_33",
+      "failure": "demo_32"
+    },
+    {
+      "initial_state_id": "pair_064",
+      "success": "demo_35",
+      "failure": "demo_34"
+    },
+    {
+      "initial_state_id": "pair_065",
+      "success": "demo_37",
+      "failure": "demo_36"
+    },
+    {
+      "initial_state_id": "pair_068",
+      "success": "demo_41",
+      "failure": "demo_40"
+    },
+    {
+      "initial_state_id": "pair_069",
+      "success": "demo_43",
+      "failure": "demo_42"
+    },
+    {
+      "initial_state_id": "pair_071",
+      "success": "demo_47",
+      "failure": "demo_46"
+    },
+    {
+      "initial_state_id": "pair_072",
+      "success": "demo_49",
+      "failure": "demo_48"
+    },
+    {
+      "initial_state_id": "pair_073",
+      "success": "demo_51",
+      "failure": "demo_50"
+    },
+    {
+      "initial_state_id": "pair_075",
+      "success": "demo_55",
+      "failure": "demo_54"
+    },
+    {
+      "initial_state_id": "pair_077",
+      "success": "demo_59",
+      "failure": "demo_58"
+    },
+    {
+      "initial_state_id": "pair_078",
+      "success": "demo_7",
+      "failure": "demo_6"
+    },
+    {
+      "initial_state_id": "pair_079",
+      "success": "demo_61",
+      "failure": "demo_60"
+    },
+    {
+      "initial_state_id": "pair_080",
+      "success": "demo_63",
+      "failure": "demo_62"
+    },
+    {
+      "initial_state_id": "pair_081",
+      "success": "demo_65",
+      "failure": "demo_64"
+    },
+    {
+      "initial_state_id": "pair_082",
+      "success": "demo_67",
+      "failure": "demo_66"
+    },
+    {
+      "initial_state_id": "pair_083",
+      "success": "demo_69",
+      "failure": "demo_68"
+    },
+    {
+      "initial_state_id": "pair_084",
+      "success": "demo_71",
+      "failure": "demo_70"
+    },
+    {
+      "initial_state_id": "pair_085",
+      "success": "demo_73",
+      "failure": "demo_72"
+    },
+    {
+      "initial_state_id": "pair_086",
+      "success": "demo_75",
+      "failure": "demo_74"
+    },
+    {
+      "initial_state_id": "pair_087",
+      "success": "demo_77",
+      "failure": "demo_76"
+    },
+    {
+      "initial_state_id": "pair_089",
+      "success": "demo_9",
+      "failure": "demo_8"
+    },
+    {
+      "initial_state_id": "pair_091",
+      "success": "demo_83",
+      "failure": "demo_82"
+    },
+    {
+      "initial_state_id": "pair_092",
+      "success": "demo_85",
+      "failure": "demo_84"
+    },
+    {
+      "initial_state_id": "pair_093",
+      "success": "demo_87",
+      "failure": "demo_86"
+    },
+    {
+      "initial_state_id": "pair_096",
+      "success": "demo_93",
+      "failure": "demo_92"
+    },
+    {
+      "initial_state_id": "pair_097",
+      "success": "demo_95",
+      "failure": "demo_94"
+    },
+    {
+      "initial_state_id": "pair_098",
+      "success": "demo_97",
+      "failure": "demo_96"
+    }
+  ],
+  "valid": [
+    {
+      "initial_state_id": "pair_003",
+      "success": "demo_103",
+      "failure": "demo_102"
+    },
+    {
+      "initial_state_id": "pair_004",
+      "success": "demo_105",
+      "failure": "demo_104"
+    },
+    {
+      "initial_state_id": "pair_014",
+      "success": "demo_123",
+      "failure": "demo_122"
+    },
+    {
+      "initial_state_id": "pair_015",
+      "success": "demo_125",
+      "failure": "demo_124"
+    },
+    {
+      "initial_state_id": "pair_018",
+      "success": "demo_131",
+      "failure": "demo_130"
+    },
+    {
+      "initial_state_id": "pair_029",
+      "success": "demo_151",
+      "failure": "demo_150"
+    },
+    {
+      "initial_state_id": "pair_032",
+      "success": "demo_157",
+      "failure": "demo_156"
+    },
+    {
+      "initial_state_id": "pair_036",
+      "success": "demo_163",
+      "failure": "demo_162"
+    },
+    {
+      "initial_state_id": "pair_050",
+      "success": "demo_189",
+      "failure": "demo_188"
+    },
+    {
+      "initial_state_id": "pair_061",
+      "success": "demo_29",
+      "failure": "demo_28"
+    },
+    {
+      "initial_state_id": "pair_066",
+      "success": "demo_39",
+      "failure": "demo_38"
+    },
+    {
+      "initial_state_id": "pair_067",
+      "success": "demo_5",
+      "failure": "demo_4"
+    },
+    {
+      "initial_state_id": "pair_070",
+      "success": "demo_45",
+      "failure": "demo_44"
+    },
+    {
+      "initial_state_id": "pair_074",
+      "success": "demo_53",
+      "failure": "demo_52"
+    },
+    {
+      "initial_state_id": "pair_076",
+      "success": "demo_57",
+      "failure": "demo_56"
+    },
+    {
+      "initial_state_id": "pair_088",
+      "success": "demo_79",
+      "failure": "demo_78"
+    },
+    {
+      "initial_state_id": "pair_090",
+      "success": "demo_81",
+      "failure": "demo_80"
+    },
+    {
+      "initial_state_id": "pair_094",
+      "success": "demo_89",
+      "failure": "demo_88"
+    },
+    {
+      "initial_state_id": "pair_095",
+      "success": "demo_91",
+      "failure": "demo_90"
+    },
+    {
+      "initial_state_id": "pair_099",
+      "success": "demo_99",
+      "failure": "demo_98"
+    }
+  ]
+}

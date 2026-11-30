@@ -1,0 +1,21 @@
+{
+  "evaluation_seed": 20261201,
+  "evaluation_states": 50,
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "max_steps": 400,
+  "models": [
+    "A",
+    "B",
+    "C"
+  ],
+  "updates": 6000,
+  "dataset_sha256": "5ad06c3591d929eadddc8a7511200a08a58686bfbb22691e966398f0fa005d66",
+  "split_sha256": "d9ebd9149cfea9cccf2fdd45dad213721d6447d488cebc573cbd0a51b9e1fd28",
+  "initial_states_sha256": "b8d03afbd2e6202252b2d2a86e9429bd78f19df1c34425a03075588f52b800c2"
+}

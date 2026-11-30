@@ -1,0 +1,8 @@
+.venv/
+.python/
+.bootstrap/
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.hdf5
+*.log

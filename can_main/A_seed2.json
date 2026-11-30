@@ -1,0 +1,15 @@
+{
+  "model": "A",
+  "seed": 2,
+  "device": "CPU",
+  "updates": 6000,
+  "batch_size": 256,
+  "hidden_layers": [
+    256,
+    256
+  ],
+  "training_steps_in_dataset": 8792,
+  "validation_steps_in_dataset": 2161,
+  "training_seconds": 10.270693399987067,
+  "validation_action_mse": 0.0496116578578949
+}

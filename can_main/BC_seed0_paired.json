@@ -1,0 +1,13 @@
+{
+  "training_seed": 0,
+  "evaluated_initial_states": 50,
+  "B_successes": 12,
+  "C_successes": 26,
+  "B_success_rate": 0.24,
+  "C_success_rate": 0.52,
+  "C_minus_B_percentage_points": 28.0,
+  "both_success": 11,
+  "C_only_success": 15,
+  "B_only_success": 1,
+  "both_failure": 23
+}

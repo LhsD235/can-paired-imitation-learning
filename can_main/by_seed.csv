@@ -1,0 +1,6 @@
+training_seed,A_successes,B_successes,C_successes,A_success_percent,B_success_percent,C_success_percent,C_minus_B_pp,C_only,B_only,both_success,both_failure
+0,25,12,26,50.0,24.0,52.0,28.0,15,1,11,23
+1,28,11,24,56.0,22.0,48.0,26.0,18,5,6,21
+2,34,8,23,68.0,16.0,46.0,30.0,18,3,5,24
+3,34,11,32,68.0,22.0,64.0,42.0,25,4,7,14
+4,17,14,25,34.0,28.0,50.0,22.0,19,8,6,17

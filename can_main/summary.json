@@ -1,0 +1,269 @@
+{
+  "protocol": {
+    "evaluation_seed": 20261201,
+    "evaluation_states": 50,
+    "training_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "max_steps": 400,
+    "models": [
+      "A",
+      "B",
+      "C"
+    ],
+    "updates": 6000,
+    "dataset_sha256": "5ad06c3591d929eadddc8a7511200a08a58686bfbb22691e966398f0fa005d66",
+    "split_sha256": "d9ebd9149cfea9cccf2fdd45dad213721d6447d488cebc573cbd0a51b9e1fd28",
+    "initial_states_sha256": "b8d03afbd2e6202252b2d2a86e9429bd78f19df1c34425a03075588f52b800c2"
+  },
+  "models": {
+    "A": {
+      "successes": 138,
+      "episodes": 250,
+      "success_rate_percent": 55.2,
+      "median_steps_when_successful": 118.0,
+      "milestones": {
+        "first_grasp_step": 177,
+        "first_grasp_lift_5cm_step": 171,
+        "first_in_goal_step": 139
+      },
+      "failed_episode_stages": {
+        "no_two_finger_contact": 73,
+        "lifted_without_goal_entry": 32,
+        "grasped_without_5cm_lift": 6,
+        "entered_goal_without_success": 1
+      }
+    },
+    "B": {
+      "successes": 56,
+      "episodes": 250,
+      "success_rate_percent": 22.4,
+      "median_steps_when_successful": 122.0,
+      "milestones": {
+        "first_grasp_step": 159,
+        "first_grasp_lift_5cm_step": 150,
+        "first_in_goal_step": 56
+      },
+      "failed_episode_stages": {
+        "no_two_finger_contact": 91,
+        "lifted_without_goal_entry": 94,
+        "grasped_without_5cm_lift": 9
+      }
+    },
+    "C": {
+      "successes": 130,
+      "episodes": 250,
+      "success_rate_percent": 52.0,
+      "median_steps_when_successful": 112.5,
+      "milestones": {
+        "first_grasp_step": 193,
+        "first_grasp_lift_5cm_step": 188,
+        "first_in_goal_step": 130
+      },
+      "failed_episode_stages": {
+        "no_two_finger_contact": 57,
+        "lifted_without_goal_entry": 58,
+        "grasped_without_5cm_lift": 5
+      }
+    }
+  },
+  "per_seed": [
+    {
+      "training_seed": 0,
+      "A_successes": 25,
+      "B_successes": 12,
+      "C_successes": 26,
+      "A_success_percent": 50.0,
+      "B_success_percent": 24.0,
+      "C_success_percent": 52.0,
+      "C_minus_B_pp": 28.0,
+      "C_only": 15,
+      "B_only": 1,
+      "both_success": 11,
+      "both_failure": 23
+    },
+    {
+      "training_seed": 1,
+      "A_successes": 28,
+      "B_successes": 11,
+      "C_successes": 24,
+      "A_success_percent": 56.0,
+      "B_success_percent": 22.0,
+      "C_success_percent": 48.0,
+      "C_minus_B_pp": 26.0,
+      "C_only": 18,
+      "B_only": 5,
+      "both_success": 6,
+      "both_failure": 21
+    },
+    {
+      "training_seed": 2,
+      "A_successes": 34,
+      "B_successes": 8,
+      "C_successes": 23,
+      "A_success_percent": 68.0,
+      "B_success_percent": 16.0,
+      "C_success_percent": 46.0,
+      "C_minus_B_pp": 30.0,
+      "C_only": 18,
+      "B_only": 3,
+      "both_success": 5,
+      "both_failure": 24
+    },
+    {
+      "training_seed": 3,
+      "A_successes": 34,
+      "B_successes": 11,
+      "C_successes": 32,
+      "A_success_percent": 68.0,
+      "B_success_percent": 22.0,
+      "C_success_percent": 64.0,
+      "C_minus_B_pp": 42.0,
+      "C_only": 25,
+      "B_only": 4,
+      "both_success": 7,
+      "both_failure": 14
+    },
+    {
+      "training_seed": 4,
+      "A_successes": 17,
+      "B_successes": 14,
+      "C_successes": 25,
+      "A_success_percent": 34.0,
+      "B_success_percent": 28.0,
+      "C_success_percent": 50.0,
+      "C_minus_B_pp": 22.0,
+      "C_only": 19,
+      "B_only": 8,
+      "both_success": 6,
+      "both_failure": 17
+    }
+  ],
+  "C_minus_B_pp": 29.6,
+  "C_minus_A_pp": -3.2,
+  "paired_counts": {
+    "C_only": 95,
+    "B_only": 21,
+    "both_success": 35,
+    "both_failure": 99
+  },
+  "paired_failures_by_stage": {
+    "B": {
+      "no_two_finger_contact": 33,
+      "lifted_without_goal_entry": 56,
+      "grasped_without_5cm_lift": 6
+    },
+    "C": {
+      "no_two_finger_contact": 10,
+      "lifted_without_goal_entry": 9,
+      "grasped_without_5cm_lift": 2
+    }
+  },
+  "starts_by_net_difference_across_seeds": {
+    "C_more": 38,
+    "tie": 6,
+    "B_more": 6
+  },
+  "timings": {
+    "A_seed0": {
+      "training_seconds": 9.154271499995957,
+      "evaluation_seconds": 82.6760365999944,
+      "validation_action_mse": 0.04541540518403053
+    },
+    "B_seed0": {
+      "training_seconds": 9.892834800004493,
+      "evaluation_seconds": 106.31680040000356,
+      "validation_action_mse": 0.042044155299663544
+    },
+    "C_seed0": {
+      "training_seconds": 9.822352800008957,
+      "evaluation_seconds": 83.90392589999828,
+      "validation_action_mse": 0.038836050778627396
+    },
+    "A_seed1": {
+      "training_seconds": 10.35768420000386,
+      "evaluation_seconds": 78.61917030000768,
+      "validation_action_mse": 0.054395657032728195
+    },
+    "B_seed1": {
+      "training_seconds": 9.524093699990772,
+      "evaluation_seconds": 109.5740533000062,
+      "validation_action_mse": 0.039671409875154495
+    },
+    "C_seed1": {
+      "training_seconds": 9.833446699994965,
+      "evaluation_seconds": 85.63798320000933,
+      "validation_action_mse": 0.03906009718775749
+    },
+    "A_seed2": {
+      "training_seconds": 10.270693399987067,
+      "evaluation_seconds": 72.20261149998987,
+      "validation_action_mse": 0.0496116578578949
+    },
+    "B_seed2": {
+      "training_seconds": 10.350413699998171,
+      "evaluation_seconds": 121.01225219998742,
+      "validation_action_mse": 0.04206031188368797
+    },
+    "C_seed2": {
+      "training_seconds": 9.301442199997837,
+      "evaluation_seconds": 94.87914739998814,
+      "validation_action_mse": 0.038635462522506714
+    },
+    "A_seed3": {
+      "training_seconds": 9.447861799999373,
+      "evaluation_seconds": 73.88411820000329,
+      "validation_action_mse": 0.048602037131786346
+    },
+    "B_seed3": {
+      "training_seconds": 10.383699300000444,
+      "evaluation_seconds": 113.82376650000515,
+      "validation_action_mse": 0.040662068873643875
+    },
+    "C_seed3": {
+      "training_seconds": 10.225830800001859,
+      "evaluation_seconds": 76.57294939999701,
+      "validation_action_mse": 0.03742775693535805
+    },
+    "A_seed4": {
+      "training_seconds": 11.19134099999792,
+      "evaluation_seconds": 101.01533189999464,
+      "validation_action_mse": 0.04670429229736328
+    },
+    "B_seed4": {
+      "training_seconds": 9.808335100009572,
+      "evaluation_seconds": 102.435616200004,
+      "validation_action_mse": 0.04020962864160538
+    },
+    "C_seed4": {
+      "training_seconds": 9.72496510000201,
+      "evaluation_seconds": 84.02083710000443,
+      "validation_action_mse": 0.03864884376525879
+    }
+  },
+  "C_label_probe": {
+    "episodes_per_label": 250,
+    "label_0_successes": 1,
+    "label_1_successes": 130,
+    "label_1_only": 129,
+    "label_0_only": 0,
+    "both_success": 1,
+    "both_failure": 120,
+    "label_0_milestones": {
+      "first_grasp_step": 173,
+      "first_grasp_lift_5cm_step": 156,
+      "first_in_goal_step": 1
+    },
+    "label_0_successes_by_seed": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0
+    }
+  }
+}

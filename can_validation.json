@@ -1,0 +1,2228 @@
+{
+  "environment": {
+    "env_name": "PickPlaceCan",
+    "env_version": "1.5.1",
+    "type": 1,
+    "env_kwargs": {
+      "has_renderer": false,
+      "has_offscreen_renderer": false,
+      "ignore_done": true,
+      "use_object_obs": true,
+      "use_camera_obs": false,
+      "control_freq": 20,
+      "controller_configs": {
+        "type": "BASIC",
+        "body_parts": {
+          "right": {
+            "type": "OSC_POSE",
+            "input_max": 1,
+            "input_min": -1,
+            "output_max": [
+              0.05,
+              0.05,
+              0.05,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "output_min": [
+              -0.05,
+              -0.05,
+              -0.05,
+              -0.5,
+              -0.5,
+              -0.5
+            ],
+            "kp": 150,
+            "damping": 1,
+            "impedance_mode": "fixed",
+            "kp_limits": [
+              0,
+              300
+            ],
+            "damping_limits": [
+              0,
+              10
+            ],
+            "position_limits": null,
+            "orientation_limits": null,
+            "uncouple_pos_ori": true,
+            "control_delta": true,
+            "interpolation": null,
+            "ramp_ratio": 0.2,
+            "input_ref_frame": "world",
+            "gripper": {
+              "type": "GRIP"
+            }
+          }
+        }
+      },
+      "robots": [
+        "Panda"
+      ],
+      "camera_depths": false,
+      "camera_heights": 84,
+      "camera_widths": 84,
+      "lite_physics": false,
+      "reward_shaping": false
+    }
+  },
+  "observation_shapes": {
+    "object": [
+      14
+    ],
+    "robot0_eef_pos": [
+      3
+    ],
+    "robot0_eef_quat": [
+      4
+    ],
+    "robot0_eef_quat_site": [
+      4
+    ],
+    "robot0_gripper_qpos": [
+      2
+    ],
+    "robot0_gripper_qvel": [
+      2
+    ],
+    "robot0_joint_pos": [
+      7
+    ],
+    "robot0_joint_pos_cos": [
+      7
+    ],
+    "robot0_joint_pos_sin": [
+      7
+    ],
+    "robot0_joint_vel": [
+      7
+    ]
+  },
+  "action_shape": [
+    7
+  ],
+  "episode_counts": {
+    "failure": 100,
+    "success": 100
+  },
+  "pair_atol": 1e-12,
+  "exact_pair_count": 84,
+  "nearest_nonmatch_difference": 0.03206338695923394,
+  "source_mask_sizes": {
+    "train": 180,
+    "valid": 20
+  },
+  "pairs_split_across_source_masks": 0,
+  "pairs": [
+    {
+      "failure": "demo_0",
+      "success": "demo_1",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_10",
+      "success": "demo_11",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_100",
+      "success": "demo_101",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_102",
+      "success": "demo_103",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_104",
+      "success": "demo_105",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_106",
+      "success": "demo_107",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_108",
+      "success": "demo_109",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_110",
+      "success": "demo_111",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_112",
+      "success": "demo_113",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_114",
+      "success": "demo_115",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_116",
+      "success": "demo_117",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_118",
+      "success": "demo_119",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_12",
+      "success": "demo_13",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_120",
+      "success": "demo_121",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_122",
+      "success": "demo_123",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_124",
+      "success": "demo_125",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_126",
+      "success": "demo_127",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_128",
+      "success": "demo_129",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_130",
+      "success": "demo_131",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_132",
+      "success": "demo_133",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_134",
+      "success": "demo_135",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_136",
+      "success": "demo_137",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_138",
+      "success": "demo_139",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_14",
+      "success": "demo_15",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_140",
+      "success": "demo_141",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_142",
+      "success": "demo_143",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_144",
+      "success": "demo_145",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_146",
+      "success": "demo_147",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_148",
+      "success": "demo_149",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_150",
+      "success": "demo_151",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_152",
+      "success": "demo_153",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_154",
+      "success": "demo_155",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_156",
+      "success": "demo_157",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_158",
+      "success": "demo_159",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_16",
+      "success": "demo_17",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_160",
+      "success": "demo_161",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_162",
+      "success": "demo_163",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_164",
+      "success": "demo_165",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_166",
+      "success": "demo_167",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_168",
+      "success": "demo_169",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_170",
+      "success": "demo_171",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_172",
+      "success": "demo_173",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_174",
+      "success": "demo_175",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_176",
+      "success": "demo_177",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_178",
+      "success": "demo_179",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_18",
+      "success": "demo_19",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_180",
+      "success": "demo_181",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_182",
+      "success": "demo_183",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_184",
+      "success": "demo_185",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_186",
+      "success": "demo_187",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_188",
+      "success": "demo_189",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_190",
+      "success": "demo_191",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_192",
+      "success": "demo_193",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_194",
+      "success": "demo_195",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_196",
+      "success": "demo_197",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_198",
+      "success": "demo_199",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_2",
+      "success": "demo_3",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_20",
+      "success": "demo_21",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_22",
+      "success": "demo_23",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_24",
+      "success": "demo_25",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_26",
+      "success": "demo_27",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_28",
+      "success": "demo_29",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_30",
+      "success": "demo_31",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_32",
+      "success": "demo_33",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_34",
+      "success": "demo_35",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_36",
+      "success": "demo_37",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_38",
+      "success": "demo_39",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_4",
+      "success": "demo_5",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_40",
+      "success": "demo_41",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_42",
+      "success": "demo_43",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_44",
+      "success": "demo_45",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_46",
+      "success": "demo_47",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_48",
+      "success": "demo_49",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_50",
+      "success": "demo_51",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_52",
+      "success": "demo_53",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_54",
+      "success": "demo_55",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_56",
+      "success": "demo_57",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_58",
+      "success": "demo_59",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_6",
+      "success": "demo_7",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_60",
+      "success": "demo_61",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_62",
+      "success": "demo_63",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_64",
+      "success": "demo_65",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_66",
+      "success": "demo_67",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_68",
+      "success": "demo_69",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_70",
+      "success": "demo_71",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_72",
+      "success": "demo_73",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_74",
+      "success": "demo_75",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_76",
+      "success": "demo_77",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_78",
+      "success": "demo_79",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_8",
+      "success": "demo_9",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_80",
+      "success": "demo_81",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_82",
+      "success": "demo_83",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_84",
+      "success": "demo_85",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_86",
+      "success": "demo_87",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_88",
+      "success": "demo_89",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_90",
+      "success": "demo_91",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_92",
+      "success": "demo_93",
+      "max_initial_state_difference": 2.220446049250313e-16
+    },
+    {
+      "failure": "demo_94",
+      "success": "demo_95",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_96",
+      "success": "demo_97",
+      "max_initial_state_difference": 0.0
+    },
+    {
+      "failure": "demo_98",
+      "success": "demo_99",
+      "max_initial_state_difference": 0.0
+    }
+  ],
+  "replays": [
+    {
+      "episode": "demo_0",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 122,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_1",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 120,
+      "steps": 122,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_10",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 130,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_11",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 138,
+      "steps": 141,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_100",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 89,
+      "initial_observation_max_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "episode": "demo_101",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 95,
+      "steps": 98,
+      "initial_observation_max_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "episode": "demo_102",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 94,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_103",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 118,
+      "steps": 121,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_104",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 81,
+      "initial_observation_max_abs_difference": 4.1221701052585047e-10
+    },
+    {
+      "episode": "demo_105",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 96,
+      "steps": 99,
+      "initial_observation_max_abs_difference": 4.1221701052585047e-10
+    },
+    {
+      "episode": "demo_106",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 68,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_107",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 82,
+      "steps": 86,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_108",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 94,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_109",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 144,
+      "steps": 147,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_110",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 80,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_111",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 91,
+      "steps": 95,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_112",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 93,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_113",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 133,
+      "steps": 137,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_114",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 110,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_115",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 124,
+      "steps": 127,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_116",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 103,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_117",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 126,
+      "steps": 129,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_118",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 80,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_119",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 88,
+      "steps": 91,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_12",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 104,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_13",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 118,
+      "steps": 121,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_120",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 100,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_121",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 107,
+      "steps": 110,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_122",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 84,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_123",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 116,
+      "steps": 119,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_124",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 75,
+      "initial_observation_max_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "episode": "demo_125",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 85,
+      "steps": 88,
+      "initial_observation_max_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "episode": "demo_126",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 88,
+      "initial_observation_max_abs_difference": 2.2351741790771484e-08
+    },
+    {
+      "episode": "demo_127",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 92,
+      "steps": 95,
+      "initial_observation_max_abs_difference": 2.2351741790771484e-08
+    },
+    {
+      "episode": "demo_128",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 89,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_129",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 101,
+      "steps": 104,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_130",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 85,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_131",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 92,
+      "steps": 95,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_132",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 60,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_133",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 92,
+      "steps": 94,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_134",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 69,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_135",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 92,
+      "steps": 95,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_136",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 61,
+      "initial_observation_max_abs_difference": 2.2351741790771484e-08
+    },
+    {
+      "episode": "demo_137",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 92,
+      "steps": 96,
+      "initial_observation_max_abs_difference": 2.2351741790771484e-08
+    },
+    {
+      "episode": "demo_138",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 55,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_139",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 79,
+      "steps": 82,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_14",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 100,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_15",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 118,
+      "steps": 121,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_140",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 103,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_141",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 123,
+      "steps": 126,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_142",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 76,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_143",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 90,
+      "steps": 93,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_144",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 81,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_145",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 85,
+      "steps": 88,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_146",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 90,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_147",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 88,
+      "steps": 91,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_148",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 67,
+      "initial_observation_max_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "episode": "demo_149",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 115,
+      "steps": 118,
+      "initial_observation_max_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "episode": "demo_150",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 79,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_151",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 116,
+      "steps": 119,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_152",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 89,
+      "initial_observation_max_abs_difference": 1.4901161193847656e-08
+    },
+    {
+      "episode": "demo_153",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 99,
+      "steps": 101,
+      "initial_observation_max_abs_difference": 1.4901161193847656e-08
+    },
+    {
+      "episode": "demo_154",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 93,
+      "initial_observation_max_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "episode": "demo_155",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 100,
+      "steps": 103,
+      "initial_observation_max_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "episode": "demo_156",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 63,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_157",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 78,
+      "steps": 81,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_158",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 73,
+      "initial_observation_max_abs_difference": 3.6874530362496216e-07
+    },
+    {
+      "episode": "demo_159",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 89,
+      "steps": 92,
+      "initial_observation_max_abs_difference": 3.6874530362496216e-07
+    },
+    {
+      "episode": "demo_16",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 101,
+      "initial_observation_max_abs_difference": 3.5980868484664086e-07
+    },
+    {
+      "episode": "demo_17",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 118,
+      "steps": 121,
+      "initial_observation_max_abs_difference": 3.5980868484664086e-07
+    },
+    {
+      "episode": "demo_160",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 73,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_161",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 88,
+      "steps": 91,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_162",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 92,
+      "initial_observation_max_abs_difference": 2.4251147556775265e-07
+    },
+    {
+      "episode": "demo_163",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 112,
+      "steps": 115,
+      "initial_observation_max_abs_difference": 2.4251147556775265e-07
+    },
+    {
+      "episode": "demo_164",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 67,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_165",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 101,
+      "steps": 105,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_166",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 90,
+      "initial_observation_max_abs_difference": 5.820766091346741e-11
+    },
+    {
+      "episode": "demo_167",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 111,
+      "steps": 114,
+      "initial_observation_max_abs_difference": 5.820766091346741e-11
+    },
+    {
+      "episode": "demo_168",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 81,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_169",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 94,
+      "steps": 97,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_170",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 64,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_171",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 108,
+      "steps": 110,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_172",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 74,
+      "initial_observation_max_abs_difference": 2.418728635156242e-07
+    },
+    {
+      "episode": "demo_173",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 92,
+      "steps": 95,
+      "initial_observation_max_abs_difference": 2.418728635156242e-07
+    },
+    {
+      "episode": "demo_174",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 82,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_175",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 127,
+      "steps": 130,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_176",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 68,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_177",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 96,
+      "steps": 99,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_178",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 68,
+      "initial_observation_max_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "episode": "demo_179",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 112,
+      "steps": 115,
+      "initial_observation_max_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "episode": "demo_18",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 84,
+      "initial_observation_max_abs_difference": 4.597017211338539e-17
+    },
+    {
+      "episode": "demo_19",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 100,
+      "steps": 103,
+      "initial_observation_max_abs_difference": 4.597017211338539e-17
+    },
+    {
+      "episode": "demo_180",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 91,
+      "initial_observation_max_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "episode": "demo_181",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 124,
+      "steps": 127,
+      "initial_observation_max_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "episode": "demo_182",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 74,
+      "initial_observation_max_abs_difference": 3.6555266014204335e-07
+    },
+    {
+      "episode": "demo_183",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 83,
+      "steps": 86,
+      "initial_observation_max_abs_difference": 3.6555266014204335e-07
+    },
+    {
+      "episode": "demo_184",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 58,
+      "initial_observation_max_abs_difference": 3.5902223238792885e-07
+    },
+    {
+      "episode": "demo_185",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 90,
+      "steps": 93,
+      "initial_observation_max_abs_difference": 3.5902223238792885e-07
+    },
+    {
+      "episode": "demo_186",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 76,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_187",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 106,
+      "steps": 109,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_188",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 67,
+      "initial_observation_max_abs_difference": 1.3877787807814457e-16
+    },
+    {
+      "episode": "demo_189",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 83,
+      "steps": 86,
+      "initial_observation_max_abs_difference": 1.3877787807814457e-16
+    },
+    {
+      "episode": "demo_190",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 67,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_191",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 87,
+      "steps": 89,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_192",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 75,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_193",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 103,
+      "steps": 107,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_194",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 82,
+      "initial_observation_max_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "episode": "demo_195",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 96,
+      "steps": 100,
+      "initial_observation_max_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "episode": "demo_196",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 83,
+      "initial_observation_max_abs_difference": 1.5078459369988195e-08
+    },
+    {
+      "episode": "demo_197",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 100,
+      "steps": 103,
+      "initial_observation_max_abs_difference": 1.5078459369988195e-08
+    },
+    {
+      "episode": "demo_198",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 64,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_199",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 86,
+      "steps": 88,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_2",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 94,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_3",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 112,
+      "steps": 115,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_20",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 100,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_21",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 96,
+      "steps": 100,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_22",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 97,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_23",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 103,
+      "steps": 103,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_24",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 107,
+      "initial_observation_max_abs_difference": 2.2351741790771484e-08
+    },
+    {
+      "episode": "demo_25",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 126,
+      "steps": 129,
+      "initial_observation_max_abs_difference": 2.2351741790771484e-08
+    },
+    {
+      "episode": "demo_26",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 103,
+      "initial_observation_max_abs_difference": 1.1175870895385742e-08
+    },
+    {
+      "episode": "demo_27",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 127,
+      "steps": 130,
+      "initial_observation_max_abs_difference": 1.1175870895385742e-08
+    },
+    {
+      "episode": "demo_28",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 99,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_29",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 125,
+      "steps": 128,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_30",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 100,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_31",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 142,
+      "steps": 145,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_32",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 98,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_33",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 104,
+      "steps": 107,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_34",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 122,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_35",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 109,
+      "steps": 112,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_36",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 120,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_37",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 95,
+      "steps": 98,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_38",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 88,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_39",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 130,
+      "steps": 133,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_4",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 96,
+      "initial_observation_max_abs_difference": 6.765421556309548e-17
+    },
+    {
+      "episode": "demo_5",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 112,
+      "steps": 115,
+      "initial_observation_max_abs_difference": 6.765421556309548e-17
+    },
+    {
+      "episode": "demo_40",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 102,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_41",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 114,
+      "steps": 117,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_42",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 103,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_43",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 104,
+      "steps": 107,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_44",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 86,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_45",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 108,
+      "steps": 111,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_46",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 122,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_47",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 115,
+      "steps": 118,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_48",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 117,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_49",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 133,
+      "steps": 136,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_50",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 112,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_51",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 127,
+      "steps": 130,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_52",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 94,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_53",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 116,
+      "steps": 118,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_54",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 95,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_55",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 105,
+      "steps": 108,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_56",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 99,
+      "initial_observation_max_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "episode": "demo_57",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 112,
+      "steps": 115,
+      "initial_observation_max_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "episode": "demo_58",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 88,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_59",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 89,
+      "steps": 91,
+      "initial_observation_max_abs_difference": 3.725290298461914e-09
+    },
+    {
+      "episode": "demo_6",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 114,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_7",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 121,
+      "steps": 124,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_60",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 129,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_61",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 129,
+      "steps": 130,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_62",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 80,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_63",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 95,
+      "steps": 98,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_64",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 95,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_65",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 135,
+      "steps": 138,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_66",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 109,
+      "initial_observation_max_abs_difference": 3.604610823160215e-07
+    },
+    {
+      "episode": "demo_67",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 141,
+      "steps": 144,
+      "initial_observation_max_abs_difference": 3.604610823160215e-07
+    },
+    {
+      "episode": "demo_68",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 99,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_69",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 115,
+      "steps": 118,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_70",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 71,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_71",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 88,
+      "steps": 91,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_72",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 89,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_73",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 126,
+      "steps": 129,
+      "initial_observation_max_abs_difference": 1.1920928955078125e-07
+    },
+    {
+      "episode": "demo_74",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 101,
+      "initial_observation_max_abs_difference": 2.7668839441830073e-16
+    },
+    {
+      "episode": "demo_75",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 142,
+      "steps": 145,
+      "initial_observation_max_abs_difference": 2.7668839441830073e-16
+    },
+    {
+      "episode": "demo_76",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 101,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_77",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 104,
+      "steps": 107,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_78",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 80,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_79",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 88,
+      "steps": 92,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_8",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 100,
+      "initial_observation_max_abs_difference": 1.6620819304202783e-16
+    },
+    {
+      "episode": "demo_9",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 127,
+      "steps": 130,
+      "initial_observation_max_abs_difference": 1.6620819304202783e-16
+    },
+    {
+      "episode": "demo_80",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 96,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_81",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 118,
+      "steps": 121,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_82",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 82,
+      "initial_observation_max_abs_difference": 7.903669829723015e-09
+    },
+    {
+      "episode": "demo_83",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 106,
+      "steps": 109,
+      "initial_observation_max_abs_difference": 7.903669829723015e-09
+    },
+    {
+      "episode": "demo_84",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 83,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_85",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 121,
+      "steps": 123,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_86",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 73,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_87",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 88,
+      "steps": 91,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_88",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 83,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_89",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 92,
+      "steps": 95,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_90",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 74,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_91",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 86,
+      "steps": 89,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_92",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 66,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_93",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 87,
+      "steps": 90,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_94",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 86,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_95",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 102,
+      "steps": 105,
+      "initial_observation_max_abs_difference": 7.450580596923828e-09
+    },
+    {
+      "episode": "demo_96",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 82,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_97",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 88,
+      "steps": 89,
+      "initial_observation_max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "episode": "demo_98",
+      "stored_terminal_reward": 0,
+      "replay_final_success": false,
+      "replay_first_success_step": null,
+      "steps": 98,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    },
+    {
+      "episode": "demo_99",
+      "stored_terminal_reward": 1,
+      "replay_final_success": true,
+      "replay_first_success_step": 118,
+      "steps": 121,
+      "initial_observation_max_abs_difference": 5.960464477539063e-08
+    }
+  ],
+  "replay_mismatches": [],
+  "versions": {
+    "python": "3.12.16",
+    "robosuite": "1.5.1",
+    "mujoco": "3.3.7",
+    "h5py": "3.13.0"
+  }
+}
