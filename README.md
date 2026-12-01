@@ -2,7 +2,15 @@
 
 **성공과 실패가 섞인 시연에서, 결과 라벨을 알려주면 로봇 팔이 캔을 더 자주 목표 칸에 넣을까?** MuJoCo의 `PickPlaceCan` 과제에서 같은 혼합 시연을 사용한 두 행동 복제 정책을 비교했다.
 
-[상세 분석](can_main/report_ko.md) · [대표 비교 영상](can_main/BC_seed0_new_20261201_006_B0_C1.mp4) · [전체 평가 CSV](can_main/rollouts.csv) · [재실행 안내](docs/reproduce.md)
+[상세 분석](can_main/report_ko.md) · [전체 평가 CSV](can_main/rollouts.csv) · [재실행 안내](docs/reproduce.md)
+
+## 시연 영상
+
+[![같은 시작 상태에서 B는 운반 중 캔을 떨어뜨리고, C는 목표 칸에 놓는다](docs/can-bc-preview.gif)](can_main/BC_seed0_new_20261201_006_B0_C1.mp4)
+
+**학습된 모델 비교.** 왼쪽 B와 오른쪽 C가 같은 위치에서 시작한다. 두 모델 모두 캔을 들어 올렸고, C는 108스텝에 배치에 성공했다. 미리보기는 처음 7초다. [전체 비교 영상](can_main/BC_seed0_new_20261201_006_B0_C1.mp4)
+
+**학습 데이터 시연.** 같은 초기 상태에서 사람이 조작한 성공·실패 한 쌍을 MuJoCo에서 재생했다. [성공 시연 `demo_1`](can_replays/demo_1.mp4) · [실패 시연 `demo_0`](can_replays/demo_0.mp4) · [재생 검증 기록](can_representative_replay.json)
 
 ## 핵심 결과
 
@@ -26,8 +34,7 @@
 
 같은 시드와 시작 상태로 짝지었을 때 **C만 성공한 경우는 95회, B만 성공한 경우는 21회**였다. C만 성공한 경우 중 56회에서 B는 캔을 5cm 이상 들어 올린 뒤에도 목표 칸에 넣지 못했다.
 
-- [운반 중 결과가 갈린 장면](can_main/BC_seed0_new_20261201_006_B0_C1.mp4)에서는 B가 캔을 떨어뜨렸고 C는 108스텝에 배치를 마쳤다.
-- [B만 성공한 장면](can_main/BC_seed0_new_20261201_010_B1_C0.mp4) · [둘 다 성공](can_main/BC_seed0_new_20261201_002_B1_C1.mp4) · [둘 다 실패](can_main/BC_seed0_new_20261201_000_B0_C0.mp4)도 기록했다.
+[B만 성공한 장면](can_main/BC_seed0_new_20261201_010_B1_C0.mp4) · [둘 다 성공](can_main/BC_seed0_new_20261201_002_B1_C1.mp4) · [둘 다 실패](can_main/BC_seed0_new_20261201_000_B0_C0.mp4)도 기록했다.
 
 같은 C 체크포인트에서 평가 입력만 바꿨을 때 **`1`은 130/250회(52.0%), `0`은 1/250회(0.4%)** 목표 칸 배치에 성공했다. [라벨 변경 비교 CSV](can_main/C_label_probe.csv)
 
