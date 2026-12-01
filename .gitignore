@@ -6,3 +6,5 @@ __pycache__/
 *.py[cod]
 *.hdf5
 *.log
+can_check/
+can_reproduced/
